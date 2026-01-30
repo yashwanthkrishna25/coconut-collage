@@ -1,0 +1,17 @@
+{
+  "files": {
+    "main.css": "/coconut-collage/static/css/main.70c267ac.css",
+    "main.js": "/coconut-collage/static/js/main.11e19f92.js",
+    "static/js/453.1dd74123.chunk.js": "/coconut-collage/static/js/453.1dd74123.chunk.js",
+    "static/media/coconute.mp4": "/coconut-collage/static/media/coconute.fbece3d4fc2781d228d1.mp4",
+    "static/media/image.png": "/coconut-collage/static/media/image.dd0f1d42247101c0064c.png",
+    "index.html": "/coconut-collage/index.html",
+    "main.70c267ac.css.map": "/coconut-collage/static/css/main.70c267ac.css.map",
+    "main.11e19f92.js.map": "/coconut-collage/static/js/main.11e19f92.js.map",
+    "453.1dd74123.chunk.js.map": "/coconut-collage/static/js/453.1dd74123.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.70c267ac.css",
+    "static/js/main.11e19f92.js"
+  ]
+}
