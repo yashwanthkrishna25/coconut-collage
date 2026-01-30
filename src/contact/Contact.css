@@ -1,0 +1,71 @@
+
+.contact-container {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 40px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.contact-container h2 {
+  text-align: center;
+  font-size: 32px;
+  color: #2e7d32;
+  margin-bottom: 20px;
+}
+
+
+.contact-container h3 {
+  margin-top: 28px;
+  font-size: 20px;
+  color: #1b5e20;
+  border-left: 4px solid #66bb6a;
+  padding-left: 10px;
+}
+
+
+.contact-container p {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.7;
+  margin: 10px 0;
+}
+
+
+.contact-container strong {
+  color: #2e7d32;
+}
+
+.contact-container a {
+  color: #2e7d32;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.contact-container a:hover {
+  text-decoration: underline;
+}
+
+
+@media (max-width: 768px) {
+  .contact-container {
+    margin: 20px;
+    padding: 25px;
+  }
+
+  .contact-container h2 {
+    font-size: 26px;
+  }
+
+  .contact-container h3 {
+    font-size: 18px;
+  }
+
+  .contact-container p {
+    font-size: 15px;
+  }
+}
+
